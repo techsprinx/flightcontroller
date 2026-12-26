@@ -34,6 +34,12 @@ while True:
             y = int(16384 + ((y - 53) / 47) * 16383)
 
         # Update vJoy
+        x=x-500
+        y=y+1400
+        if x >= 16400 and x <= 16688:
+            x = 16657
+        if y >= 15929 and y <= 16238:
+            y = 16238
         joy.set_axis(pyvjoy.HID_USAGE_X, x)
         joy.set_axis(pyvjoy.HID_USAGE_Y, y)
 
